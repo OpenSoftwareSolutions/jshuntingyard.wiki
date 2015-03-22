@@ -1,4 +1,4 @@
-# The algorithm Extended JHuntingYard in detail
+# The algorithm Extended JSHuntingYard in detail
 
 
 
