@@ -61,3 +61,14 @@ The strings are single quoted.
 
     lastIndexOf ( string x , string index )
 
+### numberFormat
+
+    numberFormat (string formatStr , double valueToFormat)
+
+### matches
+
+    matches ( string stringToBeMatched , string regex )
+
+### like
+
+    like ( string stringToBeSearchedIn , string likeSearch )
