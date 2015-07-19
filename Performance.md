@@ -12,4 +12,4 @@ There is a significant difference in the speed.
 * **JSHuntingYard** with parsing and evaluation together, time elapsed within _399 ms_
 * **JEval** evaluation without parsing, time elapsed within _432 ms_
 * **JSHuntingYard** evaluation without parsing, time elapsed within _97 ms_
-* **Compiled - reference time mesurement java byte code** , time elapsed within **_13 ms_**
+* **Java - reference time mesurement byte code** , time elapsed within _13 ms_
